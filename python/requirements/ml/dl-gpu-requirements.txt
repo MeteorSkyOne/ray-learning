@@ -14,7 +14,7 @@ torch-scatter==2.1.2+pt29cu128
 torch-sparse==0.6.18+pt29cu128
 torch-cluster==1.6.3+pt29cu128
 torch-spline-conv==1.2.2+pt29cu128
-torch-geometric==2.5.3
+torch-geometric==2.8.1
 # Declared explicitly so GPU depsets resolve nccl from cu128 torch
 # transitively rather than being pinned by the CPU-built py3.13 lock.
 nvidia-nccl-cu12; platform_system == 'Linux' and platform_machine != 'aarch64'
